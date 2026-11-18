@@ -9,7 +9,7 @@
 - **Distribution**: Developer ID署名 + Apple公証 + DMG 構築済み
   - GitHub Release v1.0.0 に DMG アップロード済み
   - `make dist` で署名・公証・DMG作成を一括実行可能
-- **Landing page**: <HOST> にダウンロードボタン追加済み
+- **Landing page**: dictate-site にダウンロードボタン追加済み
 - **Xcode対応**: Package.swift に linkerSettings 追加済み（Xcode からのビルド・実行対応）
 
 ## Architecture

@@ -54,7 +54,7 @@ Executed 11-agent parallel review covering correctness, security, performance, e
   - staple (`stapler staple`)
   - DMG 作成 (`hdiutil create`)
 - GitHub Release v1.0.0 作成・DMG アップロード済み
-- <HOST> のダウンロードボタンを実ダウンロード URL に更新
+- dictate-site のダウンロードボタンを実ダウンロード URL に更新
 
 ### 残課題
 - DMG に /Applications シンボリックリンクを追加（ドラッグ&ドロップインストーラー対応）
